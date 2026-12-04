@@ -21,7 +21,7 @@ import SpotlightCard from "@/components/SpotlightCard"
 const AIRBNB_URL =
   "https://www.airbnb.mx/rooms/789259527135581520?adults=1&source_impression_id=p3_1672608524_js6nNAp%2Bz9mB5jxH&guests=1"
 
-const img = (name: string) => `./img/galeria/${encodeURIComponent(name)}`
+const img = (name: string) => `./img/galeria/${encodeURIComponent(name)}.webp`
 
 const navLinks = [
   { href: "#inicio", label: "Inicio" },
@@ -89,28 +89,28 @@ const counts = [
 ]
 
 const gallery = [
-  "_DSC0653.JPG",
-  "_DSC1235.JPG",
-  "_DSC1259.JPG",
-  "_DSC1252.JPG",
-  "_DSC1428.JPG",
-  "Imagen PNG 22.png",
-  "_DSC1267.JPG",
-  "_DSC1353.JPG",
-  "_DSC1391.JPG",
+  "_DSC0653",
+  "_DSC1235",
+  "_DSC1259",
+  "_DSC1252",
+  "_DSC1428",
+  "Imagen PNG 22",
+  "_DSC1267",
+  "_DSC1353",
+  "_DSC1391",
 ].map((name) => ({ title: "Casa Bien A Gusto", src: img(name) }))
 
 const strip = [
-  "_DSC1248.JPG",
-  "_DSC1265.JPG",
-  "_DSC1301.JPG",
-  "_DSC1321.JPG",
-  "_DSC1348.JPG",
-  "_DSC1354.JPG",
-  "_DSC1363.JPG",
-  "_DSC1368.JPG",
-  "_DSC1394.JPG",
-  "_DSC1396.JPG",
+  "_DSC1248",
+  "_DSC1265",
+  "_DSC1301",
+  "_DSC1321",
+  "_DSC1348",
+  "_DSC1354",
+  "_DSC1363",
+  "_DSC1368",
+  "_DSC1394",
+  "_DSC1396",
 ].map(img)
 
 function InstagramIcon({ className }: { className?: string }) {
@@ -255,7 +255,7 @@ export default function App() {
         {/* Reservar: Magic UI Shimmer Button */}
         <section id="reservar" className="relative overflow-hidden py-28">
           <img
-            src="./img/cta-bg.jpg"
+            src="./img/cta-bg.webp"
             alt=""
             className="absolute inset-0 h-full w-full object-cover opacity-30"
           />

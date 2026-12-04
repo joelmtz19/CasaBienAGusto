@@ -16,4 +16,16 @@ npm run dev      # servidor local
 npm run build    # genera la carpeta dist/ para publicar
 ```
 
-Las fotos están en `public/img`. El sitio anterior (plantilla Bootstrap) quedó en `legacy/`.
+## Fotos
+
+- `public/img/galeria/`: versiones comprimidas (WebP, máx. 1400 px) que usa el sitio.
+- `fotos-originales/`: fotos en tamaño original. No se publican.
+
+Para agregar una foto nueva, ponla en `fotos-originales/galeria/`, crea su versión `.webp` en `public/img/galeria/` y agrega su nombre (sin extensión) en `src/App.tsx`.
+
+## Publicación
+
+Cada push a `main` publica el sitio en GitHub Pages con `.github/workflows/deploy.yml`.
+Requiere, una sola vez: **Settings → Pages → Source: GitHub Actions**.
+
+El sitio anterior (plantilla Bootstrap) quedó en `legacy/`.
